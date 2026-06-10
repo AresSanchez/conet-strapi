@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_shared_technology_items",
+  "info": {
+    "displayName": "Technology Item"
+  },
+  "options": {},
+  "attributes": {
+    "tittle": {
+      "type": "string"
+    },
+    "description": {
+      "type": "blocks"
+    },
+    "features": {
+      "type": "component",
+      "component": "shared.quote",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

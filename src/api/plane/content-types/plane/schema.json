@@ -1,0 +1,36 @@
+{
+  "kind": "collectionType",
+  "collectionName": "planes",
+  "info": {
+    "singularName": "plane",
+    "pluralName": "planes",
+    "displayName": "Planes"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "price": {
+      "type": "decimal"
+    },
+    "pricePeriod": {
+      "type": "string"
+    },
+    "isRecommended": {
+      "type": "boolean"
+    },
+    "sedes_zones": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::sedes-zone.sedes-zone",
+      "inversedBy": "planes"
+    }
+  }
+}

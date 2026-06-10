@@ -1,0 +1,43 @@
+{
+  "kind": "singleType",
+  "collectionName": "contact_sections",
+  "info": {
+    "singularName": "contact-section",
+    "pluralName": "contact-sections",
+    "displayName": "Contact Section"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "WhatsAppCTA": {
+      "type": "component",
+      "component": "shared.whatsapp-cta",
+      "repeatable": false
+    },
+    "officesTitle": {
+      "type": "string"
+    },
+    "ContactUsForm": {
+      "type": "string"
+    },
+    "socialTitle": {
+      "type": "string"
+    },
+    "socialMedia": {
+      "type": "component",
+      "component": "shared.social-media",
+      "repeatable": true
+    },
+    "officesDescription": {
+      "type": "blocks"
+    }
+  }
+}

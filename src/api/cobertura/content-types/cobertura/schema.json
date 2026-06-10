@@ -1,0 +1,40 @@
+{
+  "kind": "singleType",
+  "collectionName": "coberturas",
+  "info": {
+    "singularName": "cobertura",
+    "pluralName": "coberturas",
+    "displayName": "Cobertura"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "subtitle": {
+      "type": "text"
+    },
+    "feeders": {
+      "type": "integer"
+    },
+    "naps": {
+      "type": "integer"
+    },
+    "WhatsappCTA": {
+      "type": "component",
+      "component": "shared.whatsapp-cta",
+      "repeatable": false
+    },
+    "mapSection": {
+      "type": "component",
+      "component": "shared.map-section",
+      "repeatable": false
+    },
+    "description": {
+      "type": "blocks"
+    }
+  }
+}

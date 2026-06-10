@@ -1,0 +1,33 @@
+{
+  "kind": "collectionType",
+  "collectionName": "contacts",
+  "info": {
+    "singularName": "contact",
+    "pluralName": "contacts",
+    "displayName": "Contact"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "correo": {
+      "type": "email"
+    },
+    "phoneNumber": {
+      "type": "string"
+    },
+    "menssage": {
+      "type": "text"
+    },
+    "ciudad": {
+      "type": "string"
+    },
+    "planes": {
+      "type": "string"
+    }
+  }
+}

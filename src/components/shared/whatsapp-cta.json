@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_shared_whatsapp_ctas",
+  "info": {
+    "displayName": "Whatsapp CTA"
+  },
+  "options": {},
+  "attributes": {
+    "buttonText": {
+      "type": "string"
+    },
+    "phoneNumber": {
+      "type": "string"
+    },
+    "defaultMessage": {
+      "type": "string"
+    },
+    "info": {
+      "type": "blocks"
+    }
+  },
+  "config": {}
+}

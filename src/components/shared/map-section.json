@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_shared_map_sections",
+  "info": {
+    "displayName": "Map Section"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "embedUrl": {
+      "type": "text"
+    },
+    "description": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_shared_plans",
+  "info": {
+    "displayName": "Plans"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "subtitle": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,42 @@
+{
+  "kind": "collectionType",
+  "collectionName": "sedes_zones",
+  "info": {
+    "singularName": "sedes-zone",
+    "pluralName": "sedes-zones",
+    "displayName": "Sedes"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "address": {
+      "type": "text"
+    },
+    "city": {
+      "type": "string"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "url": {
+      "type": "string"
+    },
+    "slug": {
+      "type": "uid"
+    },
+    "schedule": {
+      "type": "text"
+    },
+    "planes": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::plane.plane",
+      "mappedBy": "sedes_zones"
+    }
+  }
+}
